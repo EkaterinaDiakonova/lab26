@@ -125,3 +125,17 @@
 // Console.WriteLine("Список покупок:");
 // Console.WriteLine(content);
 
+// Console.WriteLine("Вариант 8");
+
+// string path = "notes.txt";
+// string startText = "Привет" + Environment.NewLine;
+// File.WriteAllText(path, startText);
+
+// string note1 = "Как дела?";
+// string note2 = "Что делаешь?";
+        
+// File.AppendAllText(path, note1 + Environment.NewLine);
+// File.AppendAllText(path, note2 + Environment.NewLine);
+
+// string content = File.ReadAllText(path);
+// Console.WriteLine(content);
