@@ -93,20 +93,35 @@
 //     Console.WriteLine("Ошибка при чтении файла.");
 // }
 
-string path = "journal.txt";
-Console.Write("Введите заметку: ");
-string note = Console.ReadLine() ?? "";
-if (string.IsNullOrWhiteSpace(note)){
-    Console.WriteLine("Заметка не введена.");
-    return;
-}
-File.AppendAllText(
-    path,
-    note + Environment.NewLine
-);
-Console.WriteLine("Заметка сохранена.");
-Console.WriteLine($"Количество символов в заметке: {note.Length}");
-Console.WriteLine();
-Console.WriteLine("Все заметки:");
-string content = File.ReadAllText(path);
-Console.WriteLine(content);
+// string path = "journal.txt";
+// Console.Write("Введите заметку: ");
+// string note = Console.ReadLine() ?? "";
+// if (string.IsNullOrWhiteSpace(note)){
+//     Console.WriteLine("Заметка не введена.");
+//     return;
+// }
+// File.AppendAllText(
+//     path,
+//     note + Environment.NewLine
+// );
+// Console.WriteLine("Заметка сохранена.");
+// Console.WriteLine($"Количество символов в заметке: {note.Length}");
+// Console.WriteLine();
+// Console.WriteLine("Все заметки:");
+// string content = File.ReadAllText(path);
+// Console.WriteLine(content);
+
+// Console.WriteLine("задача Б");
+// string path = "shopping.txt";
+// string[] products =
+// {
+//     "Хлеб",
+//     "Молоко",
+//     "Сыр",
+//     "Яблоки"
+// };
+// File.WriteAllLines(path, products);
+// string content = File.ReadAllText(path);
+// Console.WriteLine("Список покупок:");
+// Console.WriteLine(content);
+
